@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "639024777103",
+    "project_id": "invaders2-7d66e",
+    "storage_bucket": "invaders2-7d66e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639024777103:android:53b4e8aaf890199c052dfa",
+        "android_client_info": {
+          "package_name": "com.example.invaders2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "639024777103-8bmsftenfdi46ag8q0ss91rjimsiqgor.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApWetrppUc7JzC93G5XfQSFVKCr3g7DV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "639024777103-8bmsftenfdi46ag8q0ss91rjimsiqgor.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
